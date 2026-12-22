@@ -1,41 +1,42 @@
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-<url>
-<loc>https://talvia.in/</loc>
-<lastmod>2026-05-04</lastmod>
-<priority>1.0</priority>
-</url>
 
-<url>
-<loc>https://www.talvia.in/talbina.html</loc>
-<lastmod>2026-06-01</lastmod>
-<priority>0.9</priority>
-</url>
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+
   <url>
-  <loc>https://talvia.in/blog/talbina-kya-hai.html</loc>
-  <lastmod>2026-06-03</lastmod>
-  <priority>0.8</priority>
-</url>
-<url>
-  <loc>https://www.talvia.in/blog/talbina-ke-10-zabardast-fayde.html</loc>
-  <lastmod>2026-06-03</lastmod>
-  <priority>0.8</priority>
-</url>
-<url>
-  <loc>https://www.talvia.in/blog/talbina-kaise-banaye.html</loc>
-  <lastmod>2026-06-04</lastmod>
-  <priority>0.8</priority>
-</url>
+    <loc>https://www.talvia.in/</loc>
+  </url>
+
   <url>
-  <loc>https://talvia.in/blog/talbina-for-weight-loss.html</loc>
-</url>
+    <loc>https://www.talvia.in/talbina.html</loc>
+  </url>
+
   <url>
-  <loc>https://talvia.in/blog/talbina-for-diabetes.html</loc>
-</url>
+    <loc>https://www.talvia.in/lassi.html</loc>
+  </url>
+
   <url>
-  <loc>https://talvia.in/blog/talbina-kaise-banaye.html</loc>
-</url>
-<url>
-<loc>https://talvia.in/blog/talbina-for-pregnancy.html</loc>
-</url>
+    <loc>https://www.talvia.in/blog/talbina-kya-hai.html</loc>
+  </url>
+
+  <url>
+    <loc>https://www.talvia.in/blog/talbina-ke-10-zabardast-fayde.html</loc>
+  </url>
+
+  <url>
+    <loc>https://www.talvia.in/blog/talbina-for-weight-loss.html</loc>
+  </url>
+
+  <url>
+    <loc>https://www.talvia.in/blog/talbina-for-diabetes.html</loc>
+  </url>
+
+  <url>
+    <loc>https://www.talvia.in/blog/talbina-for-pregnancy.html</loc>
+  </url>
+
+  <url>
+    <loc>https://www.talvia.in/blog/talbina-vs-oats.html</loc>
+  </url>
+
 </urlset>
 
