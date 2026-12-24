@@ -1,5 +1,5 @@
 
-
+<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 
   <url>
@@ -27,6 +27,10 @@
   </url>
 
   <url>
+    <loc>https://www.talvia.in/blog/talbina-for-weight-gain.html</loc>
+  </url>
+
+  <url>
     <loc>https://www.talvia.in/blog/talbina-for-diabetes.html</loc>
   </url>
 
@@ -38,5 +42,8 @@
     <loc>https://www.talvia.in/blog/talbina-vs-oats.html</loc>
   </url>
 
-</urlset>
+  <url>
+    <loc>https://www.talvia.in/blog/talbina-kaise-banaye.html</loc>
+  </url>
 
+</urlset>
