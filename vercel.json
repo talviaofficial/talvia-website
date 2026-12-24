@@ -1,5 +1,16 @@
+
 {
   "routes": [
-    { "src": "/", "dest": "/index.html" }
+    {
+      "src": "/",
+      "dest": "/index.html"
+    },
+    {
+      "src": "/blog/weight-gain-talbina.html",
+      "status": 301,
+      "headers": {
+        "Location": "/blog/talbina-for-weight-gain.html"
+      }
+    }
   ]
 }
