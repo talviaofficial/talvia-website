@@ -1,4 +1,4 @@
-
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -13,7 +13,7 @@
 <meta name="author" content="Talvia Enterprises Private Limited">
 
 <link rel="canonical" href="https://www.talvia.in/talbina.html">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="/style.css">
 
 <meta property="og:type" content="product">
 <meta property="og:title" content="TALVIA Talbina 200g | Manufacturer in India">
@@ -76,10 +76,9 @@
         "@id": "https://www.talvia.in/talbina.html#breadcrumb"
       },
       "mainEntity": {
-        "@id": "https://www.talvia.in/talbina.html#product"
+        "@id": "https://www.talvia.in/talbina.html#webpage"
       }
     },
-    
     {
       "@type": "BreadcrumbList",
       "@id": "https://www.talvia.in/talbina.html#breadcrumb",
@@ -104,14 +103,18 @@
 
 <style>
 .talbina-page {
+  width: 100%;
   max-width: 1100px;
-  margin: auto;
+  margin: 0 auto;
   padding: 35px 20px;
+  box-sizing: border-box;
   color: #263238;
   line-height: 1.8;
 }
 
 .talbina-hero {
+  width: 100%;
+  box-sizing: border-box;
   text-align: center;
   padding: 45px 20px;
   background: #f0fdfa;
@@ -130,18 +133,22 @@
   margin: 0 auto 20px;
 }
 
-
+/* TALVIA TALBINA PRODUCT IMAGE */
 .talbina-product-image {
   display: block;
   width: 100%;
   max-width: 420px;
-  height: auto;
+  height: auto !important;
+  max-height: none !important;
   aspect-ratio: auto;
-  object-fit: contain;
+  object-fit: contain !important;
+  object-position: center;
   margin: 25px auto;
   border-radius: 10px;
+  padding: 0;
+  background: #ffffff;
+  box-sizing: border-box;
 }
-
 
 .talbina-section {
   padding: 35px 0;
@@ -224,6 +231,18 @@
   .talbina-hero {
     padding: 30px 15px;
   }
+
+  .talbina-product-image {
+    width: 100%;
+    max-width: 350px;
+    height: auto !important;
+    max-height: none !important;
+    object-fit: contain !important;
+  }
+
+  .talbina-links {
+    padding: 25px 18px;
+  }
 }
 </style>
 
@@ -253,19 +272,19 @@ barley-based food product. Our focus is on product quality,
 authenticity and customer satisfaction.
 </p>
 
-
 <img
-  src="talbina.webp"
-  alt="TALVIA Talbina 200g pack – barley-based food product manufactured and marketed by Talvia Enterprises"
+  src="/talbina.webp"
+  alt="TALVIA Talbina 200g complete product pack – barley-based food product manufactured and marketed by Talvia Enterprises"
   class="talbina-product-image"
+  width="784"
+  height="1373"
   fetchpriority="high"
 >
 
-
 <div class="talbina-price">
-<p><strong>TALVIA Talbina – 200g</strong></p>
-<p>Maximum Retail Price (MRP)</p>
-<strong>₹249</strong>
+  <p><strong>TALVIA Talbina – 200g</strong></p>
+  <p>Maximum Retail Price (MRP)</p>
+  <strong>₹249</strong>
 </div>
 
 <p>
@@ -273,10 +292,10 @@ authenticity and customer satisfaction.
 </p>
 
 <a
-href="https://wa.me/919270209524?text=Hello%20TALVIA%2C%20I%20want%20to%20enquire%20about%20TALVIA%20Talbina%20200g."
-class="talbina-cta"
-target="_blank"
-rel="noopener"
+  href="https://wa.me/919270209524?text=Hello%20TALVIA%2C%20I%20want%20to%20enquire%20about%20TALVIA%20Talbina%20200g."
+  class="talbina-cta"
+  target="_blank"
+  rel="noopener"
 >
 Enquire About TALVIA Talbina
 </a>
@@ -381,10 +400,10 @@ talvia.official@gmail.com
 </p>
 
 <a
-href="https://wa.me/919270209524"
-class="talbina-cta"
-target="_blank"
-rel="noopener"
+  href="https://wa.me/919270209524"
+  class="talbina-cta"
+  target="_blank"
+  rel="noopener"
 >
 Order / Business Enquiry on WhatsApp
 </a>
@@ -403,4 +422,5 @@ All Rights Reserved.
 
 </body>
 </html>
+
 
